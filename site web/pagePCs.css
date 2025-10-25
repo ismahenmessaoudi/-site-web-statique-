@@ -1,0 +1,174 @@
+@import url('https://fonts.googleapis.com/css?family=Roboto');
+*{
+  margin: 0em;
+  padding: 0px;;
+  font-family: 'Roboto' , sans-serif;
+  box-sizing: border-box;
+}
+
+  html{
+    font-size:70.5%;
+  }
+
+
+  .nav2{
+    background: transparent;
+    color :white;
+  }
+
+  nav ul{
+    display:flex;
+    flex:1 1 48rem;
+    justify-content: space-around;
+    align-items: center;
+    list-style: none;
+  }
+
+  li{
+    font-size:2rem;
+   
+  }
+
+#logo{
+  width:150px;
+  height:150px;
+  position:absolute;
+  top:-46px;
+  left:1px;
+}
+
+nav{
+  min-height: 8vh;
+  display:flex;
+  align-items:center;
+  width:60%;
+  margin: auto;
+  padding: 1rem;
+}
+
+
+
+a{
+  color:blanchedalmond;
+  font-weight: bold;
+}
+  
+  a:hover {
+    color: rgb(59, 239, 252);
+    cursor: crosshair;
+  }
+  .imgdetails{
+
+  width: 50px;
+  height: 50px;
+  
+  }
+  
+  body{
+    background: url("back1.jpg") no-repeat;
+    background-size: cover;
+  }
+  .nompage{
+    color:white;
+    font-size:40px;
+    padding-bottom:2em;
+  }
+  
+
+
+  
+.listeproduit{
+ 
+    padding:3em;
+
+}
+.listeproduit .carte{
+    background-color: transparent;
+    border-radius: 10px;
+    border-top: black;
+    padding:1em;
+    box-shadow:0px 10px 5px black;
+    text-align:center;
+    font-family:"Poppins";
+   
+}
+.carte .titre {
+  color:white;
+    font-size:18px;
+    font-weight: bold;
+ 
+    
+}
+.carte img{
+    max-width: 100%;
+    border-radius: 5px;
+    transition: 0.5s ease;
+
+}
+
+.carte:hover img{
+    transform:scale(1.1);
+    transition: 1s ease;
+}
+.carte .prix {
+  color: white;
+    text-align:center;
+    margin-bottom:0.5em;
+    font-weight: bold;
+    font-size: large;
+ 
+}
+.btn {
+    background-color:yellow;
+    border:none;
+    padding:1em;
+    border-radius: 5px;
+    font-weight:bold;
+    width: 100%; }
+    .carte .details {
+    position:relative;
+    top:50px;
+    transition: 2s ease;
+    visibility: hidden;
+    opacity:0;
+}
+.btn:hover{
+    box-shadow:0px 5px 5px red;
+    color:red;
+}
+.carte:hover .details {
+
+    opacity: 1;
+    visibility: visible;
+    top:0px;
+    transition: 2s ease;
+    
+}
+.titre,
+.prix {
+    opacity :1;
+    transition: 0.5s ease ;
+}
+.carte:hover .prix,
+.carte:hover .titre {
+    opacity: 0;
+    transition: 1s ease;
+}
+.produits{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-column-gap:20px;
+    grid-row-gap:40px;
+}
+
+
+  .propos-text {
+    font-family: "Poppins", san-serif;
+    background-color: rgba(255, 255, 255, 0.7);
+    padding: 5em;
+    border-radius: 10px;
+  }
+  .propos-text p {
+    text-align: center;
+  }
+  

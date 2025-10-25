@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <title>Menu</title>
+    <link rel="stylesheet" href="menu.css" />
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.6.3/css/all.css" />
+    <script src="menu.js"></script>
+  </head>
+  <body>
+      <header class="nav1">
+         <p>Bienvenue sur Loupe Informatique</p>
+      </header>
+
+      <header class="nav2">
+         <nav>
+           <img src="logo5.png" alt="logo" id="logo">
+           <ul>
+              <li class="acc"><a href="#"><i class="fa fa-home"></i>Accueil</a></li>
+              <li class="acc"><a href="#"><i class="fa fa-home"></i>Admin</a></li>
+              <li><a a href="#"><i class="fas fa-clipboard"></i>A propos</a></li>
+              <li>
+                 <a href="https://www.instagram.com/loupe_informatique/"><i class="fab fa-instagram"></i></a>
+                 <a href="https://www.facebook.com/loupe1Informatique/"><i class="fab fa-facebook"></i></a>
+                 <a href="mailto:Messaoudiismahen26@gmail.com"><i class="fas fa-envelope"></i></a>
+              </li>
+              <li class="dcnx"><a href="connexion.html"><i class="fas fa-sign-out-alt"></i>  Se déconnecter</a></li>
+           </ul>
+         </nav>
+      </header>
+
+      <div class="corps_page">
+         <div class="etat">
+         <span class="selectionner">Selectionner votre gouvernorat avant de rechercher :   </span>   
+         <select name="btnSelect" id="select" onclick="activer()" requiered>
+            <option value="Tunis" >Tunis</option>
+            <option value="Djerba" >Djerba</option>
+            <option value="Souuse" >Sousse</option>
+            <option value="Sfax" >Sfax</option>
+            <option value="Mounastir" >Mounastir</option>
+            <option value="Beja" >Beja</option>
+            <option value="Bizerte" >Bizerte</option>
+            <option value="Tataouine" >Tataouine</option>
+            <option value="Tozeur" >Tozeur</option>
+            <option value="Jendouba" >Jendouba</option>
+            <option value="Zaghouan" >Zaghouan</option>
+            <option value="Siliana" >Siliana</option>
+            <option value="Sidi Bouzid" >Sidi Bouzid</option>
+            <option value="Kasserine" >Kasserine</option>
+            <option value="Gafsa" >Gafsa</option>
+            <option value="Kairouan" >Kairouan</option>
+            <option value="El Kef" >El Kef</option>
+            <option value="Médenine" >Médenine</option>
+            <option value="Mahdia" >Mahdia</option>
+            <option value="Nabeul" >Nabeul</option>
+         </select>
+      </div>
+
+         <div class="barre_recherche">
+         <form name="frm">
+           <input type="text" name="rechercher" placeholder="Recherchez ici ..." disabled=true /> 
+           <button type="button" name="btnRech" ><a class="classe1"><i class="fas fa-search"  onclick="rechercher()" ></i></a></button>
+           <label id="phrase_erreur"></label>
+         </form>
+         </div>
+
+         <div class="lst_categories">
+            <header><i class="fas fa-list"></i>  Toutes catégories</header>
+            <ul>
+                <li><a href="lesOrdi.html"><i class="fas fa-desktop"></i>Ordinateurs Bureaux</a></li>
+                <li><a href="pagePeriph.html" ><i class="fas fa-qrcode"></i>Périphériques informatiques</a></li>
+                <li><a href="pagePCs.html"><i class="fas fa-chalkboard"></i>PC</a></li>
+                <li><a href="stockage.html"><i class="fas fa-compact-disc"></i>Stockage de données</a></li>
+                <li><a href="smartphone.html"><i class="fas fa-mobile"></i>Smartphones</a></li>
+
+
+            </ul>
+         </div>
+        
+      </div>
+         <div class="propos-text">
+             <footer>
+                 <h1 style="text-align: center;" id="pop"> à propos</h1>
+                 <p> loupe informatique est un site web qui vous permet de faire une recherche 
+                     sur n'importe quel matériel infomatique et de gagner du temps   </p>
+             </footer>
+         </div>
+  </body>
+</html>
